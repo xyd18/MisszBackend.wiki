@@ -47,3 +47,11 @@ GET http://127.0.0.1:8000/dream/all/
     ]
 }
 ```
+
+## 可以参考的模型
+1. 句子相似度（Semantic Textual Similarity）
+sentence_transformers
+    + [训练](https://www.sbert.net/examples/training/sts/README.html)
+    + [使用](https://www.sbert.net/docs/quickstart.html)，[详细一点的使用](sbert.net/docs/usage/semantic_textual_similarity.html)
+    + [选择预训练模型](https://www.sbert.net/docs/pretrained_models.html)
+
