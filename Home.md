@@ -64,7 +64,8 @@ POST http://127.0.0.1:8000/dream/good/
 2
 }
 ```
-3. 点踩
+4. 点踩
+
 POST http://127.0.0.1:8000/dream/bad/
 
 
