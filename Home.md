@@ -48,6 +48,7 @@ GET http://127.0.0.1:8000/dream/all/
 }
 ```
 3. 点赞
+
 POST http://127.0.0.1:8000/dream/good/
 
 
